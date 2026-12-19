@@ -34,6 +34,7 @@ In order to be in this awesome list, each product needs to have all of the follo
 - [Blendo](https://www.blendo.co) 
 - [panoply] (https://panoply.io)
 - [Flatly](https://flatly.io/) 
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflow automation with human approval gates.
 
 ## Mobile App Centric
 - [Thunkable](https://thunkable.com/)
